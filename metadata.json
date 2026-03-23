@@ -1,0 +1,5 @@
+{
+  "name": "KARAVIDNYA OS",
+  "description": "A high-performance Digital Twin Dashboard for monitoring and controlling a 6-DOF robotic arm swarm.",
+  "requestFramePermissions": []
+}
